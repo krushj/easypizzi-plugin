@@ -1,8 +1,6 @@
-<<<<<<< HEAD
 # easypizzi-plugin
 To build an AI-powered creative specialist that helps creators discover great ideas, research them deeply, select compelling topics, and transform them into engaging YouTube videos, Shorts, books and novels. It should understand each creator's unique preferences, develop their creative vision, produce natural, high-quality content.
-=======
-# easypizzi
+
 
 One plugin, two portable skills (open `SKILL.md` format).
 
@@ -41,4 +39,3 @@ skills/
 - Live research needs a host with web search. Without it, the skill says so and marks claims unverified.
 - YouTube rules are re-checked at use time (see `references/04`); the dated notes there were checked on 2026-12-05.
 - Not yet run against the acceptance tests in the spec. Start with the Phase 1 tests and send back what fails.
->>>>>>> 0a28a87 (Initial commit: easypizzi plugin (skill, auditor, GPT version))
