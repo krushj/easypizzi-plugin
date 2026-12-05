@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "easypizzi",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Creator Studio for YouTube videos, Shorts, books, novels, and adversarial review.",
   "author": {
     "name": "Krushna"
@@ -31,11 +31,14 @@
         ],
         "websiteURL": "https://github.com/krushj/easypizzi-plugin",
         "supportURL": "https://github.com/krushj/easypizzi-plugin/issues",
-        "logo": "assets/easypizzi-icon.png",
-        "composerIcon": "assets/easypizzi-icon.png",
+        "privacyPolicyURL": "https://github.com/krushj/easypizzi-plugin/blob/main/docs/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/krushj/easypizzi-plugin/blob/main/docs/TERMS.md",
+        "logo": "./assets/easypizzi-icon.png",
+        "composerIcon": "./assets/easypizzi-icon.png",
         "brandColor": "#4B2E83"
       },
       "review": {
+        "commerce": false,
         "prompts": [
           "Give me 20 video ideas about a subject, then recommend the strongest three for my audience.",
           "Research a current topic for a YouTube video and label each important claim as verified, interpretation, opinion, estimate, prediction, or unverified.",
