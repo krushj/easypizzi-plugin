@@ -1,0 +1,11 @@
+{
+  "name": "easypizzi",
+  "owner": { "name": "Krushna" },
+  "plugins": [
+    {
+      "name": "easypizzi",
+      "source": "./",
+      "description": "Creator Studio and Universal Adversarial Auditor skills."
+    }
+  ]
+}
