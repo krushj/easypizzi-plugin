@@ -36,3 +36,6 @@ Note: older write-ups say the directory is only for MCP apps. Current OpenAI doc
 - [ ] `git push` to `main`
 - [ ] Users told how to update (table above)
 - [ ] If listed in a directory: resubmit or confirm the sync
+
+## Release script
+On `dev`, with changes committed: `scripts/release.sh [patch|minor|major]` (default patch). It bumps `version` in `.claude-plugin/plugin.json`, commits, pushes `dev` and opens a pull request into `main` (uses the GitHub CLI `gh` if installed, otherwise prints the compare link). Merge the PR to release. Add `--dry-run` to preview the new version without committing.
