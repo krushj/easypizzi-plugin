@@ -1,6 +1,9 @@
 # easypizzi-plugin
 To build an AI-powered creative specialist that helps creators discover great ideas, research them deeply, select compelling topics, and transform them into engaging YouTube videos, Shorts, books and novels. It should understand each creator's unique preferences, develop their creative vision, produce natural, high-quality content.
 
+> **Release:** on `dev`, commit your changes, then run `scripts/release.sh` (patch), `scripts/release.sh minor` or `scripts/release.sh major`. It bumps the version, pushes `dev` and opens a PR into `main`. Add `--dry-run` to preview.
+
+
 
 One plugin, two portable skills (open `SKILL.md` format). The same files are used everywhere: no separate per-platform copies.
 
