@@ -6,4 +6,4 @@ Two portable skills in the open SKILL.md format. Load the relevant `SKILL.md` fi
 
 Rules that always apply: never fabricate sources, statistics or capabilities; say when web access, memory or analytics are unavailable; do only the stage requested; verify current YouTube rules from official sources; never claim something is saved, tested or verified unless it was.
 
-Release and publishing rules: see `PUBLISHING.md` (bump `version` in `.claude-plugin/plugin.json` on every release; one source of truth in `skills/`; never claim updates are automatic unless the platform does it).
+Release and publishing rules: see `docs/PUBLISHING.md` (bump `version` in `.claude-plugin/plugin.json` on every release; one source of truth in `skills/`; never claim updates are automatic unless the platform does it).
