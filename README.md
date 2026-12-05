@@ -54,4 +54,4 @@ Copy `skills/easypizzi/templates/creator-profile.md` to your project as `creator
 - Not yet run against the acceptance tests in the spec, and not yet tested inside ChatGPT.
 
 ## Publishing and updates
-See `PUBLISHING.md` for how to distribute through Claude and ChatGPT, how updates reach users, and the release checklist.
+See `docs/PUBLISHING.md` for how to distribute through Claude and ChatGPT, how updates reach users, and the release checklist.

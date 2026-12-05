@@ -53,7 +53,7 @@ BODY="Release v$NEW
 Changes since $BASE_BRANCH:
 $(git log --oneline "origin/$BASE_BRANCH..HEAD" 2>/dev/null | sed 's/^/- /')
 
-Checklist (see PUBLISHING.md):
+Checklist (see docs/PUBLISHING.md):
 - [ ] Tested from $HEAD_BRANCH
 - [ ] Version bumped (done by script)
 - [ ] After merge: update public GPT, tell users the update commands"
@@ -70,4 +70,4 @@ else
   echo "gh not installed. Open the PR here:"
   echo "https://github.com/$SLUG/compare/$BASE_BRANCH...$HEAD_BRANCH?expand=1"
 fi
-echo "Merge the PR, then users update (see PUBLISHING.md)."
+echo "Merge the PR, then users update (see docs/PUBLISHING.md)."
