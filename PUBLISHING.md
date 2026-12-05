@@ -1,5 +1,5 @@
 # Publishing and updating rules
-> **Release:** on `dev`, commit your changes, then run `scripts/release.sh` (patch), `scripts/release.sh minor` or `scripts/release.sh major`. It bumps the version, pushes `dev` and opens a PR into `main`. Add `--dry-run` to preview.
+Release commands: see the top of `README.md`.
 
 Researched 2026-12-05 from official Anthropic and OpenAI pages. Both platforms change often: re-check the linked pages before submitting.
 

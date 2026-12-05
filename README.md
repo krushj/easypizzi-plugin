@@ -1,9 +1,26 @@
 # easypizzi-plugin
 To build an AI-powered creative specialist that helps creators discover great ideas, research them deeply, select compelling topics, and transform them into engaging YouTube videos, Shorts, books and novels. It should understand each creator's unique preferences, develop their creative vision, produce natural, high-quality content.
 
-> **Release:** on `dev`, commit your changes, then run `scripts/release.sh` (patch), `scripts/release.sh minor` or `scripts/release.sh major`. It bumps the version, pushes `dev` and opens a PR into `main`. Add `--dry-run` to preview.
+## Release commands
 
+Setup (once):
+1. `gh repo create krushj/easypizzi-plugin-dev --private` (private working repo)
+2. `cd /Users/krushna/Personal/easypizzi-plugin`
+3. `git remote rename origin public` (public repo)
+4. `git remote add origin git@github.com:krushj/easypizzi-plugin-dev.git`
+5. `git push -u origin dev`
+6. `git push origin main`
+7. `git push public --delete dev` (keep `dev` off the public repo)
+8. `git remote -v` (check: `origin` = dev repo, `public` = public repo)
 
+Each release:
+1. Commit your changes on `dev`.
+2. `scripts/release.sh` (patch), `scripts/release.sh minor` or `scripts/release.sh major`. Add `--dry-run` to preview. It bumps the version, pushes `dev` and opens a PR into `main` in the private repo.
+3. Merge the PR on GitHub.
+4. `git checkout main`
+5. `git pull origin main`
+6. `git push public main` (publish only `main`)
+7. `git checkout dev`
 
 One plugin, two portable skills (open `SKILL.md` format). The same files are used everywhere: no separate per-platform copies.
 
