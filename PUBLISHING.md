@@ -1,4 +1,5 @@
 # Publishing and updating rules
+Release commands: see the top of `README.md`.
 
 Researched 2026-12-05 from official Anthropic and OpenAI pages. Both platforms change often: re-check the linked pages before submitting.
 

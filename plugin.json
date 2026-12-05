@@ -1,0 +1,53 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "easypizzi",
+  "version": "0.1.2",
+  "description": "Creator Studio for YouTube videos, Shorts, books, novels, and adversarial review.",
+  "author": {
+    "name": "Krushna"
+  },
+  "keywords": [
+    "youtube",
+    "shorts",
+    "scriptwriting",
+    "books",
+    "novels",
+    "research",
+    "audit",
+    "skills"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "EasyPizzi Creator Studio",
+        "shortDescription": "Ideas, scripts, and books",
+        "longDescription": "EasyPizzi Creator Studio helps creators develop YouTube videos, Shorts, books, and novels. It supports idea generation, topic research, packaging, long-form scripts, Shorts, production plans, performance reviews, fiction, nonfiction, creator profiles, and editorial quality checks. Its companion adversarial auditor reviews skills, plans, scripts, strategies, code, and documents for risks, gaps, and actionable improvements.",
+        "developerName": "Krushna",
+        "category": "Creativity",
+        "defaultPrompt": [
+          "Give me strong YouTube video ideas for my audience.",
+          "Research this topic and separate verified facts from interpretation.",
+          "Audit this script or plan and find the most important weaknesses."
+        ],
+        "websiteURL": "https://github.com/krushj/easypizzi-plugin",
+        "supportURL": "https://github.com/krushj/easypizzi-plugin/issues",
+        "logo": "assets/easypizzi-icon.png",
+        "composerIcon": "assets/easypizzi-icon.png",
+        "brandColor": "#4B2E83"
+      },
+      "review": {
+        "prompts": [
+          "Give me 20 video ideas about a subject, then recommend the strongest three for my audience.",
+          "Research a current topic for a YouTube video and label each important claim as verified, interpretation, opinion, estimate, prediction, or unverified.",
+          "Turn this chosen topic into a strong title, thumbnail direction, description, outline, and production package.",
+          "Write a long-form YouTube script from this brief, with a clear hook, sourced claims, and an editorial quality check.",
+          "Create three YouTube Shorts from this long-form idea with hooks, spoken scripts, timing, and a final review.",
+          "Review this script, strategy, or document adversarially and return prioritized findings, root causes, and a fix roadmap."
+        ]
+      },
+      "publication": {
+        "release_notes": "Initial OpenAI submission package for the portable EasyPizzi Creator Studio and adversarial auditor skills."
+      }
+    }
+  }
+}
