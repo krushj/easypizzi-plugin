@@ -32,3 +32,6 @@ Copy `skills/easypizzi/templates/creator-profile.md` to your project as `creator
 - Live research needs web search. Without it the skill says so and marks claims unverified.
 - YouTube rules are re-checked at use time (`references/04`, dated notes checked 2026-12-05).
 - Not yet run against the acceptance tests in the spec, and not yet tested inside ChatGPT.
+
+## Publishing and updates
+See `PUBLISHING.md` for how to distribute through Claude and ChatGPT, how updates reach users, and the release checklist.
