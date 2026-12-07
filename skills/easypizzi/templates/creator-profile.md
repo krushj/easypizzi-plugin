@@ -75,6 +75,8 @@ Last updated: YYYY-MM-DD
 - Content restrictions:
 - Style references (qualities you like):
 - Citation style (nonfiction):
+- Chapter title pattern and page pattern (see book-pattern.md):
+- Image plan (none / kinds, colour or B&W, who supplies them):
 - Editions: Kindle eBook / paperback / hardcover; KDP Select or wide:
 - Trim size, paper (white/cream), interior (B&W/colour):
 - Text alignment and typography (print / Kindle):
