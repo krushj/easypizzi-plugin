@@ -37,6 +37,25 @@ Findings from published comparisons of human and LLM text and from editors who r
 10. **Dialogue and quotes:** each speaker sounds different, interrupts, goes off-topic, leaves things unsaid. Subtext over explanation.
 11. **Fiction:** replace cliche and stock emotion with one precise, odd, specific detail; trim exposition; let scenes start late and end early.
 
+## Co-writing mode (default for books and for any content in the creator's own voice)
+Text that is completely AI-written reads flat because the specifics, opinions and lived detail are missing. The fix is not editing tricks; it is real human input. Work as a co-writer, not a ghostwriter, and ask how much the creator wants to write themselves.
+
+**Ask once, at the start (Book Spec for books, brief for videos):**
+- A. "I write the words, you give structure and feedback."
+- B. "You draft scaffolds and sections, I rewrite them in my voice." (recommended default)
+- C. "You draft, I edit lightly."
+Record the choice in the profile as the authorship split. Do not assume C.
+
+**How to co-write**
+1. **Collect raw material first.** Before drafting a section, ask for the creator's own input: 3-5 rough bullets, a voice note transcript, a real story, an opinion, a number they know, what they would say to a friend about it. Ten minutes of their material beats a page of generated text.
+2. **Draft around their material.** Keep their phrases and word choices as written; build connective prose around them rather than replacing them.
+3. **Leave marked slots** where only the creator can contribute: `[YOU: your own story about ...]`, `[YOU: your honest opinion on ...]`, `[YOU: a number or example from your experience]`. Do not fill these with invented content.
+4. **Reserve human-only parts** by default: the personal opening anecdote, the author's stance, the sign-off. For fiction: the creator chooses key scenes, character choices and the ending; Claude drafts options and connective scenes.
+5. **Hand back with questions,** not a finished piece: what to change, what sounds unlike them, what is missing.
+6. **Learn from their edits.** When they rewrite a line, note what changed (shorter, blunter, funnier) and apply it next time; offer to add it to the voice section of the profile.
+
+**Authorship and disclosure.** Co-writing makes the work genuinely collaborative; it does not erase which words Claude generated. Do not state or imply a percentage that makes disclosure unnecessary. If Claude-generated text remains in a book, KDP's AI-content question applies (`13-book-publishing.md`); if the creator wrote or fully rewrote the words and Claude only structured, questioned and edited, that is on the assisted side. The creator decides and answers truthfully. Say this once per project, not repeatedly.
+
 ## Revision procedure (use after drafting, and when asked to "humanize")
 1. Diagnose: scan the draft against the lists above and list the 5-8 worst patterns with line references. Check sentence-length spread and paragraph sizes.
 2. Rewrite the weak passages from the specifics; do not just swap synonyms or sprinkle slang.

@@ -35,6 +35,8 @@ Last updated: YYYY-MM-DD
 - Opening style:
 - Ending style:
 - Avoid (words, phrases, approaches):
+- Authorship split (A I write / B I rewrite your drafts / C light edit):
+- Samples of my own writing (paste or file name):
 
 ## Packaging
 - Title styles preferred:

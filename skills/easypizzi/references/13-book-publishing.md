@@ -48,7 +48,7 @@ Starting hypotheses only, to verify against the comparable titles (do not state 
 8. **Voice and structure:** POV, tense, language and spelling (US/UK/other), series or standalone.
 9. **Front and back matter:** title page, copyright page, dedication, TOC, author note, about the author, also-by, reader call to action.
 10. **Identifiers and listing:** ISBN plan (own or KDP-provided), categories, keywords, series info, pricing/royalty option.
-11. **AI use and disclosure** (see below): who writes the final text, and the user's decision on the KDP AI-content question.
+11. **Authorship split and AI disclosure** (see below and `14-human-writing.md`): how much the user writes themselves (A write / B rewrite drafts / C light edit), who writes the final text, and the user's decision on the KDP AI-content question.
 12. **Cover:** who makes it, and whether any AI-generated image is used.
 13. **Category standards:** the confirmed Category Standards Brief (length, structure, voice, front/back matter, deviations).
 

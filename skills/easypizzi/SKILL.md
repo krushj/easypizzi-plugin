@@ -63,7 +63,7 @@ Run the relevant passes in `references/12-editorial-quality.md`. Do not mark con
 - Idea sets: a compact table or list, then a recommended pick with the reason.
 - Scripts, outlines, story bibles and manuscripts over a screen long: write to a file in the user's folder (markdown) rather than pasting; send the path and a two-line summary.
 - Cite sources as `[Title](URL)` with publication date and, if different, event date. Keep a claim log for scripts (`references/03`).
-- Write like a person, not a model: apply `references/14-human-writing.md` to every draft (specifics, varied rhythm, the creator's own voice, no AI tics). Never fabricate personal anecdotes or claim text is undetectable.
+- Write like a person, not a model: apply `references/14-human-writing.md` to every draft (specifics, varied rhythm, the creator's own voice, no AI tics). Co-write: ask for the creator's own bullets, stories and opinions first, leave `[YOU: ...]` slots, never fabricate personal anecdotes or claim text is undetectable.
 
 ## Status of this version
 
