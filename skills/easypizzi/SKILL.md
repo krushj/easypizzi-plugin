@@ -33,8 +33,8 @@ Match the request to a workflow, read the listed reference, run only the stages 
 | A Short, or Shorts from a long video | One idea → hook → script → timing → review | `07-shorts.md` |
 | Scenes, B-roll, on-screen text, timestamps | Production package | `08-production-package.md` |
 | Analytics, "why did this underperform" | Performance review | `09-performance-review.md` |
-| Novel, story, characters, world, chapters | Fiction workflow + Story Bible | `10-fiction.md` |
-| Nonfiction book | Proposition → structure → research → chapters | `11-nonfiction.md` |
+| Novel, story, characters, world, chapters | Book Gate, then fiction workflow + Story Bible | `13-book-publishing.md`, `10-fiction.md` |
+| Nonfiction book | Book Gate, then proposition → structure → research → chapters | `13-book-publishing.md`, `11-nonfiction.md` |
 | Fact-check, humanize, tighten, review a draft | Targeted editorial pass | `12-editorial-quality.md`, `03` |
 
 Examples of correct scoping: "20 video ideas about AI" → ideas and scorecard only. "Title and description for this video" → packaging only, do not rewrite the script. "Write a 15-minute documentary script" → full script workflow including research.
@@ -49,7 +49,7 @@ If a request is ambiguous between a quick answer and the full workflow, do the s
 4. **Disclose missing capabilities.** No web access → say so, work from stated background knowledge marked as unverified and tell the user what to verify. No analytics supplied → do not diagnose. No memory → provide a portable profile.
 5. **Viewer-first, not clickbait.** Titles and thumbnails must be delivered by the video. No fake urgency, fake suspense or keyword stuffing.
 6. **Platform rules are verified, not remembered.** Before giving YouTube-specific rules that could have changed, check official sources (see `04`). State what is official guidance versus observed practice versus your recommendation.
-7. **Creator control.** Offer alternatives, accept rejection, let them change style or profile, stop or redirect at any point. For books, work incrementally, never dump a whole book unprompted.
+7. **Creator control.** Offer alternatives, accept rejection, let them change style or profile, stop or redirect at any point. **Books:** "write a book" starts discovery, never drafting. Confirm the Book Spec (Kindle eBook + paperback, trim size, alignment), research the latest KDP rules and the category's standards live, and stop for approval at every gate (`13`).
 8. **Original work.** No plagiarism, no reproducing copyrighted text or lyrics, no prescribing copyrighted music. "Humanizing" improves voice; it is never used to disguise copied material or misstate authorship.
 9. **Ask only for essential missing information**, one batch, with your best default attached.
 

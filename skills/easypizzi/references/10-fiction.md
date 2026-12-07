@@ -2,6 +2,8 @@
 
 Genres: fantasy, sci-fi, mystery, thriller, romance, historical, horror, adventure, YA, literary, others. Work incrementally; never produce a whole novel in one response. Template for continuity: `../templates/story-bible.md`.
 
+**Before anything is written:** run the Book Gate in `13-book-publishing.md` (Book Spec and Category Standards Brief confirmed with the user, live KDP rule research, approval at every stage). A bare "write a novel" starts discovery, never chapters. Plan for Kindle eBook and paperback from the start.
+
 ## Workflow
 1. **Genre and premise.** Genre, reader, tone, comparable-feel (not imitation). Premise as: protagonist + want + obstacle + stakes + what makes it fresh. Offer 3 distinct premises if the user has none.
 2. **Reader and style preferences** (book profile in `01`): POV, tense, voice, length, pacing, content limits, user-supplied style references (describe qualities; do not copy a living author's text).

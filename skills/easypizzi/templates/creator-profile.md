@@ -73,3 +73,8 @@ Last updated: YYYY-MM-DD
 - Content restrictions:
 - Style references (qualities you like):
 - Citation style (nonfiction):
+- Editions: Kindle eBook / paperback / hardcover; KDP Select or wide:
+- Trim size, paper (white/cream), interior (B&W/colour):
+- Text alignment and typography (print / Kindle):
+- Category standards confirmed (length, structure, front/back matter):
+- AI disclosure decision for KDP (who writes the final text):
