@@ -35,7 +35,7 @@ Match the request to a workflow, read the listed reference, run only the stages 
 | Analytics, "why did this underperform" | Performance review | `09-performance-review.md` |
 | Novel, story, characters, world, chapters | Book Gate, then fiction workflow + Story Bible | `13-book-publishing.md`, `10-fiction.md` |
 | Nonfiction book | Book Gate, then proposition → structure → research → chapters | `13-book-publishing.md`, `11-nonfiction.md` |
-| Fact-check, humanize, tighten, review a draft | Targeted editorial pass | `12-editorial-quality.md`, `03` |
+| Fact-check, humanize, tighten, review a draft | Targeted editorial pass | `12-editorial-quality.md`, `14-human-writing.md`, `03` |
 
 Examples of correct scoping: "20 video ideas about AI" → ideas and scorecard only. "Title and description for this video" → packaging only, do not rewrite the script. "Write a 15-minute documentary script" → full script workflow including research.
 
@@ -63,7 +63,7 @@ Run the relevant passes in `references/12-editorial-quality.md`. Do not mark con
 - Idea sets: a compact table or list, then a recommended pick with the reason.
 - Scripts, outlines, story bibles and manuscripts over a screen long: write to a file in the user's folder (markdown) rather than pasting; send the path and a two-line summary.
 - Cite sources as `[Title](URL)` with publication date and, if different, event date. Keep a claim log for scripts (`references/03`).
-- Natural spoken, human prose. Avoid generic AI openers, stacked summaries, filler transitions and empty motivation.
+- Write like a person, not a model: apply `references/14-human-writing.md` to every draft (specifics, varied rhythm, the creator's own voice, no AI tics). Never fabricate personal anecdotes or claim text is undetectable.
 
 ## Status of this version
 
