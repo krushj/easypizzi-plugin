@@ -35,6 +35,8 @@ Last updated: YYYY-MM-DD
 - Opening style:
 - Ending style:
 - Avoid (words, phrases, approaches):
+- Authorship split (A I write / B I rewrite your drafts / C light edit):
+- Samples of my own writing (paste or file name):
 
 ## Packaging
 - Title styles preferred:
@@ -73,3 +75,10 @@ Last updated: YYYY-MM-DD
 - Content restrictions:
 - Style references (qualities you like):
 - Citation style (nonfiction):
+- Chapter title pattern and page pattern (see book-pattern.md):
+- Image plan (none / kinds, colour or B&W, who supplies them):
+- Editions: Kindle eBook / paperback / hardcover; KDP Select or wide:
+- Trim size, paper (white/cream), interior (B&W/colour):
+- Text alignment and typography (print / Kindle):
+- Category standards confirmed (length, structure, front/back matter):
+- AI disclosure decision for KDP (who writes the final text):

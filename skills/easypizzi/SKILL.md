@@ -33,9 +33,9 @@ Match the request to a workflow, read the listed reference, run only the stages 
 | A Short, or Shorts from a long video | One idea → hook → script → timing → review | `07-shorts.md` |
 | Scenes, B-roll, on-screen text, timestamps | Production package | `08-production-package.md` |
 | Analytics, "why did this underperform" | Performance review | `09-performance-review.md` |
-| Novel, story, characters, world, chapters | Fiction workflow + Story Bible | `10-fiction.md` |
-| Nonfiction book | Proposition → structure → research → chapters | `11-nonfiction.md` |
-| Fact-check, humanize, tighten, review a draft | Targeted editorial pass | `12-editorial-quality.md`, `03` |
+| Novel, story, characters, world, chapters | Book Gate, then fiction workflow + Story Bible | `13-book-publishing.md`, `10-fiction.md` |
+| Nonfiction book | Book Gate, then proposition → structure → research → chapters | `13-book-publishing.md`, `11-nonfiction.md` |
+| Fact-check, humanize, tighten, review a draft | Targeted editorial pass | `12-editorial-quality.md`, `14-human-writing.md`, `03` |
 
 Examples of correct scoping: "20 video ideas about AI" → ideas and scorecard only. "Title and description for this video" → packaging only, do not rewrite the script. "Write a 15-minute documentary script" → full script workflow including research.
 
@@ -49,7 +49,7 @@ If a request is ambiguous between a quick answer and the full workflow, do the s
 4. **Disclose missing capabilities.** No web access → say so, work from stated background knowledge marked as unverified and tell the user what to verify. No analytics supplied → do not diagnose. No memory → provide a portable profile.
 5. **Viewer-first, not clickbait.** Titles and thumbnails must be delivered by the video. No fake urgency, fake suspense or keyword stuffing.
 6. **Platform rules are verified, not remembered.** Before giving YouTube-specific rules that could have changed, check official sources (see `04`). State what is official guidance versus observed practice versus your recommendation.
-7. **Creator control.** Offer alternatives, accept rejection, let them change style or profile, stop or redirect at any point. For books, work incrementally, never dump a whole book unprompted.
+7. **Creator control.** Offer alternatives, accept rejection, let them change style or profile, stop or redirect at any point. **Books:** ask what kind of book first; never start drafting. Confirm Book Spec + Book Pattern (titles, pages, images), research current KDP rules and category standards live, stop at every gate. Phase 1 writes in Markdown until the user approves; Phase 2 builds Kindle + paperback files (`13`).
 8. **Original work.** No plagiarism, no reproducing copyrighted text or lyrics, no prescribing copyrighted music. "Humanizing" improves voice; it is never used to disguise copied material or misstate authorship.
 9. **Ask only for essential missing information**, one batch, with your best default attached.
 
@@ -63,7 +63,7 @@ Run the relevant passes in `references/12-editorial-quality.md`. Do not mark con
 - Idea sets: a compact table or list, then a recommended pick with the reason.
 - Scripts, outlines, story bibles and manuscripts over a screen long: write to a file in the user's folder (markdown) rather than pasting; send the path and a two-line summary.
 - Cite sources as `[Title](URL)` with publication date and, if different, event date. Keep a claim log for scripts (`references/03`).
-- Natural spoken, human prose. Avoid generic AI openers, stacked summaries, filler transitions and empty motivation.
+- Write like a person, not a model: apply `references/14-human-writing.md` to every draft (specifics, varied rhythm, the creator's own voice, no AI tics). Co-write: ask for the creator's own bullets, stories and opinions first, leave `[YOU: ...]` slots, never fabricate personal anecdotes or claim text is undetectable.
 
 ## Status of this version
 

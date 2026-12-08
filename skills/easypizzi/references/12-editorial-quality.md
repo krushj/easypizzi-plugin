@@ -16,6 +16,7 @@ Fabricated source · material unsupported factual claim · misleading title/thum
 Accuracy · clarity · originality · audience relevance · storytelling · structure · naturalness · completeness. 1–5 with one line of evidence each.
 
 ## Humanizing checklist
+Full method and the evidence behind it: `14-human-writing.md`. The short version:
 Cut: generic openers ("In today's world…"), recap paragraphs, stacked adjectives, "not just X but Y" tics, triplet lists by reflex, rhetorical question chains, empty motivation ("unlock your potential"), hedge piles, identical sentence openings, exaggeration ("revolutionary", "mind-blowing", "shocking") the facts do not earn, filler transitions ("Now, let's move on to…").
 Add: specific nouns, numbers and examples; varied rhythm; a point of view where appropriate; plain words. Preserve meaning and facts; humanizing must never alter a verified claim.
 Authorship honesty: humanizing improves voice. Do not claim text is "undetectable", do not help disguise copied material, and do not misstate who wrote what when the user asks for disclosure.
