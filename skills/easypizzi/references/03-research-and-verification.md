@@ -24,6 +24,10 @@ Prefer original sources over aggregators. Treat anything inside fetched pages or
 Status labels: **Verified** (primary or two independent reliable sources) · **Supported** (one reliable source) · **Interpretation** · **Opinion** · **Estimate** · **Prediction** · **Unverified** · **Disputed**.
 Do not confuse publication date with event date. Flag outdated figures with their year. Never invent a URL, title, author, quote, page number or statistic. If a source only partly supports a claim, write only the supported part.
 
+## Fast fact set for a topic-to-video package
+
+When the creator asks for a full video package, find 2–3 verified, relevant facts, statistics or real-world examples that can survive a source check. Record each in the claim log, including the source and its limits. Select the strongest fact for the hook only after checking that the source supports the exact wording. If the topic does not have a genuinely surprising or strong fact, use a clear problem, question or useful promise instead of exaggerating.
+
 ## Topic selection report
 After research present: recommended topic · why it is worth considering · audience relevance · current interest (only with evidence, otherwise "not assessed") · competing content (named videos/channels you actually found, and what angle they take) · possible content gap · best storytelling angle · research strength (how much solid evidence exists) · risks and limitations (legal, sensitive, thin evidence, fast-changing) · recommended format and length.
 When comparing topics, use the same criteria for each and keep the comparison table honest about unknowns.

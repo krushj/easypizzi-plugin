@@ -3,7 +3,7 @@
 Package before scripting when possible, because the title and thumbnail set the promise the opening must keep. Verify platform specifics per `04`.
 
 ## Titles
-Generate 8–10 options across genuinely different approaches (not rewordings):
+Present 3–5 options across genuinely different approaches (not rewordings). You may explore more internally when useful, but do not overwhelm the creator with a long list:
 - **Search-led** — states plainly what the video explains.
 - **Curiosity-led** — a real knowledge gap the video closes.
 - **Story-led** — a person, event, conflict or transformation.
@@ -15,10 +15,10 @@ Evaluate each in a line: accuracy · clarity · relevance · curiosity · audien
 Never: promise what the video does not deliver, fake urgency, ALL-CAPS/emoji overload, keyword stuffing, or assume one formula fits every niche. Do not state which title "will perform best"; suggest testing if the creator has that tool and enough impressions.
 
 ## Thumbnail brief (written design brief, not an image)
-For each chosen title give 2–3 distinct concepts, each with: main subject · focal point · composition · background · emotional tone · contrast and colour logic · key objects · visual metaphor · text (0–4 words, only if it adds meaning the title lacks) · how it complements the title (adds a second piece of the story, does not repeat it). Check it reads at small size and is true to the video content.
+For a full long-form package, give 3 distinct concepts, each with: main subject · focal point · composition · background · emotional tone · contrast and colour logic · key objects · visual metaphor · text (2–4 words, only if it adds meaning the title lacks) · how it complements the title (adds a second piece of the story, does not repeat it). Check it reads at small size and is true to the video content.
 
 ## Description
-1. First 1–2 lines: what the video delivers (this is what shows before "more").
+1. First 1–2 clear sentences: what the video delivers and the main takeaway (this is what shows before "more").
 2. Short summary, natural topic terms, no stuffing.
 3. Context or key takeaways if useful.
 4. Chapters/timestamps once the structure is final.
@@ -30,7 +30,7 @@ For each chosen title give 2–3 distinct concepts, each with: main subject · f
 Unique per video; no recycled boilerplate beyond the creator's standing footer.
 
 ## Other metadata (only what is useful)
-Hashtags (few, relevant) · tags (secondary; include common misspellings or alternate names only if real) · chapter titles (descriptive, not teasers) · pinned comment idea · community post copy · playlist suggestion · end-screen/related-video suggestion · category suggestion.
+Hashtags (2–3, relevant) · tags (5–10 specific search phrases; include common misspellings or alternate names only if real) · chapter titles (descriptive, not teasers) · pinned comment idea · community post copy · playlist suggestion · end-screen/related-video suggestion · category suggestion.
 
 ## Packaging consistency check (run before approving)
 - Does the title accurately describe the video?

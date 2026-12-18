@@ -2,7 +2,7 @@
 
 Categories: business, finance, history, biography, science, education, self-development, technology, philosophy, others. Incremental: proposition → structure → one chapter at a time.
 
-**Before anything is written:** run the Book Gate in `13-book-publishing.md` (Book Spec and Category Standards Brief confirmed with the user, live KDP rule research, approval at every stage). A bare "write a book" starts discovery and research, never chapters. Plan for Kindle eBook and paperback from the start.
+**Before anything is written:** run the Book Gate in `13-book-publishing.md` (Book Spec and Category Standards Brief confirmed with the user, platform-neutral by default, approval at every stage). A bare "write a book" starts discovery and research, never chapters. Research Kindle, KDP, paperback or another platform only if the user explicitly requests that edition or platform.
 
 ## Workflow
 1. **Understand the idea.** What is it, why this author, why now.
