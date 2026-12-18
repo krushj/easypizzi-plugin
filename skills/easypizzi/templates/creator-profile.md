@@ -3,8 +3,8 @@
 Last updated: YYYY-MM-DD
 
 ## Channel (YouTube)
-- Channel name:
-- Niche / main subjects:
+- Channel name: Simplyfy Knowledge
+- Niche / main subjects: Tech & Productivity
 - Language:
 - Target country / audience region:
 - Purpose of the channel:
@@ -19,7 +19,7 @@ Last updated: YYYY-MM-DD
 
 ## Content preferences
 - Genres:
-- Typical video length:
+- Typical video length: Long-form 8–12 minutes; Shorts under 60 seconds by default
 - Narration style:
 - Storytelling approach:
 - Research depth: light | standard | deep
@@ -32,23 +32,23 @@ Last updated: YYYY-MM-DD
 - Vocabulary: simple | mixed | advanced
 - Sentence length:
 - Narration perspective (I / we / you / third person):
-- Opening style:
+- Opening style: Immediate curiosity gap, bold claim, or relatable problem; no channel intro before value
 - Ending style:
 - Avoid (words, phrases, approaches):
 - Authorship split (A I write / B I rewrite your drafts / C light edit):
 - Samples of my own writing (paste or file name):
 
 ## Packaging
-- Title styles preferred:
-- Thumbnail style:
-- Description format / standing footer:
-- Hashtags:
-- Call to action:
+- Title styles preferred: Search-led, curiosity-led, benefit-led, story-led and question-based; present 3–5 options
+- Thumbnail style: Three concepts for long-form; clear focal point, strong contrast, 2–4-word overlay when useful
+- Description format / standing footer: 1–2 clear summary sentences, natural keywords, key takeaway and one simple CTA
+- Hashtags: 2–3 relevant hashtags
+- Call to action: One clear next step: save, comment, try the tip or watch a related video
 - Chapters / timestamps:
 
 ## Production
 - Voiceover or presenter:
-- Visual style:
+- Visual style: Screen recordings, B-roll, zooms and text pop-ups; target a meaningful change every 2–4 seconds when it improves clarity
 - B-roll approach:
 - On-screen graphics:
 - Music / sound direction:

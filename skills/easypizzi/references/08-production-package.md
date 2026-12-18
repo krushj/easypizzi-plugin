@@ -12,6 +12,10 @@ Turns a final, approved script into instructions a creator or editor can execute
 7. **Production notes** — difficult scenes, required research material, footage needs, licensing and permission risks (images of people, trademarks, archival footage, fair-use reliance), visual accuracy concerns (maps, dates, reconstructions, AI-generated visuals that must be labelled as such).
 8. **Chapters and timestamps** — generate from the final structure with descriptive titles; flag that timestamps must be updated after the edit.
 
+## Visual rhythm target
+
+For fast-paced tech and productivity videos, plan a meaningful visual or on-screen change roughly every 2–4 seconds when the material supports it: screen recordings, B-roll, zooms, diagrams, cursor emphasis or text pop-ups. This is a planning target, not a demand for constant cuts. Hold a shot when the viewer needs time to read, understand a demonstration or feel a story beat. Every visual change must clarify or advance the narration.
+
 ## Format
 Default: a markdown table per scene (Time · Narration · Visual · On-screen · Audio · Notes), written to a file, with a one-page summary on top: total runtime estimate, asset checklist, licensing checklist, open items.
 For Shorts, one compact beat list instead of scene tables.
